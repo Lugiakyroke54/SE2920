@@ -2,3 +2,6 @@
 <li>Cat</li>
 <li>Dog</li>
 <li>Horse</li>
+
+<li> Cow </li>
+<li> Duck </li>
